@@ -14,7 +14,7 @@ These commands are further explained in the Node Commands section.
 
 ## ACCompiler.exe
 
-This is the program that is used to compile .xml files to .agf for use with ACEngine.exe. I am going to look into the possibility of integrating .agf files with the ACEngine.exe to create standalone adventures that have the game data embedded into the engine.
+This is the program that is used to compile .xml files to .agf for use with ACEngine.exe. Later on the behaviour of the compiler might change so that it compiles the .agf file and copies ACEngine.exe to the name of the adventure game file, so that no parameters are required for executing the game. (For example, MyAdventure.agf and MyAdventure.exe)
 
 This program runs in the command prompt.
 
@@ -22,6 +22,8 @@ Usage: accompiler.exe <filename.xml>
 
 ## ACEngine.exe
 
-This is the final program, the one that runs your text adventures. Later on I might be able to integrate agf files into a standalone executable that contains the engine and specific game data, but for now games are run using the command:
+This is the final program, the one that runs your text adventures. Games are run using the command:
 
 ACEngine.exe <adventurefile.agf>
+
+As stated in the ACCompiler section, the behaviour will most likely change so that ACCompiler creates a copy of the engine with a corresponding .exe name from the game data file so that no parameters are required to run the game.
