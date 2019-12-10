@@ -1,13 +1,15 @@
 ## List of commands available
 
-SetVar - set a value for a variable, the variable to which this is applied can be selected from the variable dropdown menu
+**SetVar** - set a value for a variable, the variable to which this is applied can be selected from the variable dropdown menu
 
-IncreaseVar - increase the value of a variable (for example, increase Money by 100)
+**IncreaseVar** - increase the value of a variable (for example, increase Money by 100)
 
-DecreaseVar - decrease the value of a variable
+**DecreaseVar** - decrease the value of a variable
 
-DisplayMessage - displays a message and prompts the user to press any key to continue
+**DisplayMessage** - displays a message and prompts the user to press any key to continue
 
-TextPrompt - prompt the user to type a value to store into a variable (the variable to which the value is assigned to is selectable from the variable dropdown)
+**DisplayMessageDirect** - displays a message without waiting for key press
+
+**TextPrompt** - prompt the user to type a value to store into a variable (the variable to which the value is assigned to is selectable from the variable dropdown)
 
 This list of commands will expand as the project progresses further. 
