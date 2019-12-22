@@ -6,7 +6,7 @@
 
 **DecreaseVar** - decrease the value of a variable
 
-**DisplayMessage** - displays a message and prompts the user to press any key to continue
+**DisplayMessage** - displays a message and waits for the user to press any key to continue
 
 **DisplayMessageDirect** - displays a message without waiting for key press
 
