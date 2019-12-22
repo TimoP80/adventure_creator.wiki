@@ -1,6 +1,6 @@
 Here are some ideas that I'm thinking of implementing:
 
-- Scripting capabilities using Object Pascal style code for even more advanced adventures.
+- Scripting capabilities, either with a custom script engine or a ready-made component such as RemObjects PascalScript, 
 
 - Testing of the adventure to find loose ends (nodes with no choices or empty nodes with no text)
 
