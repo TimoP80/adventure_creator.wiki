@@ -12,4 +12,6 @@
 
 **TextPrompt** - prompt the user to type a value to store into a variable (the variable to which the value is assigned to is selectable from the variable dropdown)
 
+**RunScript** - Runs a script, selectable from a dropdown box.
+
 This list of commands will expand as the project progresses further. 
