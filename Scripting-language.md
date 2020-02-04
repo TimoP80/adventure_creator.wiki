@@ -2,10 +2,80 @@ The scripting language in Adventure Creator is similar to C but with some custom
 
 This is what a typical script might look like:
 
-**void** Main () {
+`**void** Main () {`
 
-DisplayMessage("Hello world");
+`DisplayMessage("Hello world");`
 
-}
+`}`
 
-Only the Main function is required to be present in the script. 
+Only the Main function is required to be present in the script. Other functions can be called from the Main function. Currently only Main() is executed when a script is called from the XML structure. Scripts can be executed in node commands and choice commands. If you want an action to happen in a specific choice, you should put the script call to the choice commands. And if you want actions to occur when the node is displayed, the script call should be put to the node commands section.
+
+List of functions available:
+
+**GotoXY**(x, y)
+
+Move the cursor to the desired point in the console window.
+
+**ClrScr**()
+
+Clears the screen
+
+**TextColor**(color)
+
+Change the text color to one of the 15 available colors.
+
+**TextBackground**(color)
+
+Change the background color of the text to one of the 15 available colors.
+
+**RandomFromList** (param1, param2, ...)
+
+Select a value from the list. You can specify as many items as you like, there is no hard limit.
+You can use either integer values or string values.
+
+For example: 
+`SetVar $Example = RandomFromList("Foo","Bar,"AnotherItem","YetAnotherItem");`
+
+**DisplayMessage**(message1, message2, ...)
+
+Displays a message with a carriage return after the line, corresponds to WriteLn in Pascal. You
+can add variables to the message by concatenating them as separate parameters. 
+For example:
+`DisplayMessage("The value of this variable is ",Variable);`
+
+**DisplayMessageNoLN**(message1, message2, ...)
+
+Same as DisplayMessage but does not add a carriage return. Corresponds to Write in Pascal.
+
+**WaitForKeyPress**()
+
+Prompts the user to press any key.
+
+**Random**(range)
+
+Returns a random number from the range specified. Must be used with SetVar commands.
+
+**InitRandomChance**()
+
+Initializes the random chance list. To be used in conjunction with the special RandomChance commands.
+
+**ExecuteRandomChance**()
+
+Runs the random chance selection routine. The resulting node is stored in a variable so you must use it like this:
+
+`SetVar $TargetNode = ExecuteRandomChance();`
+
+**ReadInput**()
+
+Reads a string value from the user. Should be used with a SetVar command. The value is stored in the variable used.
+Example:
+`SetVar $Name = ReadInput();`
+
+**Return**(value)
+
+NOT USED YET!
+This built in function is used in functions other than Main() in case you wish to return a value from a function. This is not implemented yet.
+
+**SetCurrentNode**(nodename)
+
+Changes the current node to the desired node. The node must exist so be careful when setting this value. Non-existent node names may cause errors.
