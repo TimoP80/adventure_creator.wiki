@@ -31,6 +31,40 @@ The full syntax for a typical script is as follows: ( [] denotes optional sectio
 
 Only the Main function is required to be present in the script. Other functions can be called from the Main function. Currently only Main() is executed when a script is called from the XML structure. Scripts can be executed in node commands and choice commands. If you want an action to happen in a specific choice, you should put the script call to the choice commands. And if you want actions to occur when the node is displayed, the script call should be put to the node commands section.
 
+Valid colors for TextBackground/TextColor:
+
+`Black`
+
+`Blue`
+
+`Green`
+
+`Cyan`
+
+`Red`
+
+`Magenta`
+
+`Brown`
+
+`LightGray`
+
+`DarkGray`
+
+`LightBlue`
+
+`LightGreen`
+
+`LightCyan`
+
+`LightRed`
+
+`LightMagenta`
+
+`Yellow`
+
+`White`
+
 List of functions available:
 
 **GotoXY**(x, y)
@@ -40,6 +74,10 @@ Move the cursor to the desired point in the console window.
 **ClrScr**()
 
 Clears the screen
+
+**ClrEol**()
+
+Clears to the end of line. Useful for setting a background color for one line.
 
 **TextColor**(color)
 
