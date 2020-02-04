@@ -8,6 +8,27 @@ This is what a typical script might look like:
 
 `}`
 
+The full syntax for a typical script is as follows: ( [] denotes optional section)
+
+`[ Variables: `
+
+`var`
+   `foo1 = 10;`  
+   `foo2 = 15;`  
+   `foo3 = "Test";`  
+`]`
+
+`Functions:`
+
+`void Main () {`
+
+`[_Commands, ..._]`
+
+`[SetVar $Variable = <FunctionCall()|number|identifier|string>]`
+
+`}`
+
+
 Only the Main function is required to be present in the script. Other functions can be called from the Main function. Currently only Main() is executed when a script is called from the XML structure. Scripts can be executed in node commands and choice commands. If you want an action to happen in a specific choice, you should put the script call to the choice commands. And if you want actions to occur when the node is displayed, the script call should be put to the node commands section.
 
 List of functions available:
