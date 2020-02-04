@@ -26,6 +26,8 @@ The full syntax for a typical script is as follows: ( [] denotes optional sectio
 
 `[SetVar $Variable = <FunctionCall()|number|identifier|string>]`
 
+`[RandomChance ( <probability> ) set target_node <nodename>]`
+
 `}`
 
 
