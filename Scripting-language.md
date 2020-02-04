@@ -2,7 +2,7 @@ The scripting language in Adventure Creator is similar to C but with some custom
 
 This is what a typical script might look like:
 
-`**void** Main () {`
+`void Main () {`
 
 `DisplayMessage("Hello world");`
 
