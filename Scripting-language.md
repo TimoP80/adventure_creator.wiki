@@ -74,6 +74,8 @@ List of functions available:
 **GotoXY**(x, y)
 
 Move the cursor to the desired point in the console window.
+Instead of specifying a number, you can type WhereX or WhereY instead, these constants return the
+current x and y position of the cursor.
 
 **ClrScr**()
 
