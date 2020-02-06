@@ -12,7 +12,7 @@ Commands are executed after the node text and choices have been displayed.
 
 These commands are further explained in the Node Commands section.
 
-There is also a scripting language to provide more complex operations during gameplay. The scripting language is described in the Scripting Language section of this wiki.
+There is also a scripting language to provide more complex operations during gameplay. The scripting language is described in the [Scripting Language](https://github.com/TimoP80/adventure_creator/wiki/Scripting-language) section of this wiki.
 
 ## ACCompiler.exe
 
