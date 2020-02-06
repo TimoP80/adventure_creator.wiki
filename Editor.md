@@ -12,6 +12,8 @@ Commands are executed after the node text and choices have been displayed.
 
 These commands are further explained in the Node Commands section.
 
+There is also a scripting language to provide more complex operations during gameplay. The scripting language is described in the Scripting Language section of this wiki.
+
 ## ACCompiler.exe
 
 This is the program that is used to compile .xml files to .agf for use with ACEngine.exe. Later on the behaviour of the compiler might change so that it compiles the .agf file and copies ACEngine.exe to the name of the adventure game file, so that no parameters are required for executing the game. (For example, MyAdventure.agf and MyAdventure.exe)
