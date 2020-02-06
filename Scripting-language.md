@@ -10,7 +10,7 @@ This is what a typical script might look like:
 
 The full syntax for a typical script is as follows: ( [] denotes optional section)
 
-`[ Variables: `
+`[ GlobalVariables: `
 
 `var`
    `foo1 = 10;`  
@@ -32,6 +32,8 @@ The full syntax for a typical script is as follows: ( [] denotes optional sectio
 
 
 Only the Main function is required to be present in the script. Other functions can be called from the Main function. Currently only Main() is executed when a script is called from the XML structure. Scripts can be executed in node commands and choice commands. If you want an action to happen in a specific choice, you should put the script call to the choice commands. And if you want actions to occur when the node is displayed, the script call should be put to the node commands section.
+
+Scripts can be flagged as boot scripts, multiple scripts can be executed when the game starts. They are executed in the order they appear in the script list. This is great for fancy intro screens and such.
 
 Valid colors for TextBackground/TextColor:
 
@@ -111,6 +113,10 @@ Same as DisplayMessage but does not add a carriage return. Corresponds to Write 
 **WaitForKeyPress**()
 
 Prompts the user to press any key.
+
+**Delay**(amount)
+
+This causes the program to sleep for a specified amount of milliseconds.
 
 **Random**(range)
 
