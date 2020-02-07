@@ -69,7 +69,7 @@ Valid colors for TextBackground/TextColor:
 
 `White`
 
-List of functions available:
+## List of functions available:
 
 **GotoXY**(x, y)
 
@@ -148,6 +148,10 @@ This built in function is used in functions other than Main() in case you wish t
 **SetCurrentNode**(nodename)
 
 Changes the current node to the desired node. The node must exist so be careful when setting this value. Non-existent node names may cause errors.
+
+## Random List Functions
+
+These random lists are useful for specifying random names, sentences etc. They are global so all scripts can see them. You could add a few boot scripts that initialize specific lists of stuff.
 
 **InitRandomList**(name_id)
 
