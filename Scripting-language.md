@@ -1,4 +1,4 @@
-The scripting language in Adventure Creator is similar to C but with some custom keywords. The language is called simply AdventureScript.
+The scripting language in Adventure Creator is similar to C but with some custom keywords. The language is called simply AdventureScript. The syntax is still rather limited but I will try to expand it in future releases with support for more complex expressions in command parameters and loop keywords such as while, for and repeat.
 
 This is what a typical script might look like:
 
