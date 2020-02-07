@@ -148,3 +148,15 @@ This built in function is used in functions other than Main() in case you wish t
 **SetCurrentNode**(nodename)
 
 Changes the current node to the desired node. The node must exist so be careful when setting this value. Non-existent node names may cause errors.
+
+**InitRandomList**(name_id)
+
+Initializes a list of random strings with the id <name_id>. This can be seen by other scripts because they are stored in a global variable. The id used to identify the list by name.
+
+**AddToRandomList**(name_id, text)
+
+Adds a string to the specified random string list.
+
+**GetFromRandomList**(name_id)
+
+Retrieves a random string from the list <name_id>.
