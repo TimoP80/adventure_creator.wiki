@@ -149,6 +149,15 @@ This built in function is used in functions other than Main() in case you wish t
 
 Changes the current node to the desired node. The node must exist so be careful when setting this value. Non-existent node names may cause errors.
 
+**ReplaceVars**(varname)
+
+Replaces variable values in the supplied variable. These variable names are prepended by the $-sign.
+
+**PlaySound**(soundfilename)
+
+Plays a specified music file, streamed from disk. These files are specified in the additional files section of the
+adventure game file. They are unpacked to the default windows temp directory so you only need to supply the filename of the music file.
+
 ## Random List Functions
 
 These random lists are useful for specifying random names, sentences etc. They are global so all scripts can see them. You could add a few boot scripts that initialize specific lists of stuff.
