@@ -158,6 +158,14 @@ Replaces variable values in the supplied variable. These variable names are prep
 Plays a specified music file, streamed from disk. These files are specified in the additional files section of the
 adventure game file. They are unpacked to the default windows temp directory so you only need to supply the filename of the music file.
 
+**PlayModule**(modulefilename)
+
+Plays a music module, in .xm, .s3m, .mod or other format supported by the BASS library.
+
+**PlayMusic**(musicfilename)
+
+Plays an .mp3 or .flac file.
+
 ## Random List Functions
 
 These random lists are useful for specifying random names, sentences etc. They are global so all scripts can see them. You could add a few boot scripts that initialize specific lists of stuff.
